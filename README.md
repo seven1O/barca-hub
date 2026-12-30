@@ -17,3 +17,4 @@ Elegir y conectar una fuente de datos deportivos que permita consultar el FC Bar
 
 ## Nota
 Proyecto independiente y no oficial. No está afiliado al FC Barcelona.
+Actualización de BARÇA HUB
