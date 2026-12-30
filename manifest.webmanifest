@@ -1,0 +1,13 @@
+{
+  "name": "BARÇA HUB",
+  "short_name": "BARÇA HUB",
+  "description": "Centro de información del FC Barcelona",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#101522",
+  "icons": [
+    {"src":"./assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}
